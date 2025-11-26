@@ -1,0 +1,7 @@
+{
+  "name": "LingoQuest AI",
+  "description": "An immersive RPG-style language learning app powered by Gemini 2.5 Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
